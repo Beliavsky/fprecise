@@ -1,0 +1,15 @@
+name = "fprecise"
+version = "0.1.0"
+license = "MIT"
+author = "Fortran translation of microprediction/precise"
+description = "Online (incremental) covariance and correlation estimation in Fortran"
+
+[build]
+auto-executables = false
+auto-tests = true
+auto-examples = true
+
+[fortran]
+implicit-typing = false
+implicit-external = false
+source-form = "free"
